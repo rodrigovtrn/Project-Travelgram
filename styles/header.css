@@ -46,17 +46,11 @@ nav :last-child img{
 
 .bio{
     display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
-.info{
-    display: flex;
-}
 
-
-
-.description{
-    display: flex;
-}
 
 .description > img{
     width: 150px;
@@ -65,4 +59,5 @@ nav :last-child img{
 
 .description h1{
     font-size: 32px;
+
 }
